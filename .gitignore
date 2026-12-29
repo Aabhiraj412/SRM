@@ -56,3 +56,8 @@ Backend/db.sqlite3
 Backend/dump.rdb
 Backend/.cache/
 Backend/.config/
+
+# Secrets: never commit environment files
+.env
+.env.*
+!.env.example
